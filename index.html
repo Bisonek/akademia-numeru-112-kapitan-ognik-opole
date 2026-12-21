@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akademia Numeru 112 – Kapitan Ognik Opole | Bezpłatne materiały dla dzieci, przedszkoli i OSP</title>
+<meta name="description" content="Bezpłatna edukacyjna strona z Opola: numer alarmowy 112 dla dzieci, scenariusze zajęć o bezpieczeństwie, materiały dla OSP, bezpieczeństwo pożarowe w przedszkolu i karty pracy – bezpieczna droga do szkoły.">
+<meta property="og:title" content="Akademia Numeru 112 – Kapitan Ognik Opole">
+<meta property="og:description" content="Bezpłatne materiały o numerze alarmowym 112 dla dzieci, przedszkoli i OSP.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bisonek.github.io/akademia-numeru-112-kapitan-ognik-opole/hero.jpg">
+<meta property="og:locale" content="pl_PL">
+<link rel="canonical" href="https://bisonek.github.io/akademia-numeru-112-kapitan-ognik-opole/">
+<style>
+:root{--m:#c8921b;--md:#8a5d00;--red:#c62828;--bg:#fff8e8;--ink:#2b2118}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(135deg,#f6c453,#c8921b);padding:2rem 1rem 1rem;text-align:center}
+header h1{margin:0 auto 1rem;max-width:900px;font-size:clamp(1.4rem,3.6vw,2.4rem);line-height:1.25;color:#2b1a00}
+.hero{display:block;width:100%;max-width:1000px;margin:0 auto;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.motto{font-style:italic;font-size:1.2rem;margin:1rem auto;max-width:800px;color:#3b2500;font-weight:600}
+main{max-width:960px;margin:0 auto;padding:1rem}
+section{background:#fff;border-radius:14px;padding:1.2rem 1.4rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+h2{color:var(--md);margin-top:0;border-bottom:3px solid #f6c453;padding-bottom:.3rem}
+.big{font-size:1.1rem}
+.rules{counter-reset:r;list-style:none;padding:0}
+.rules li{counter-increment:r;margin:.7rem 0;padding-left:3rem;position:relative}
+.rules li:before{content:counter(r);position:absolute;left:0;top:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--red);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.num{color:var(--red);font-weight:800}
+.quiz button{display:block;width:100%;text-align:left;margin:.4rem 0;padding:.7rem 1rem;border:2px solid #e0c98a;border-radius:10px;background:#fffdf5;font-size:1rem;cursor:pointer}
+.quiz button:hover{background:#ffeebb}
+.quiz button.ok{background:#c8f0c8;border-color:#2e7d32}
+.quiz button.bad{background:#ffd0d0;border-color:var(--red)}
+.nav{background:var(--red);color:#fff;border:0;border-radius:10px;padding:.7rem 1.4rem;font-size:1rem;cursor:pointer;margin-top:.8rem}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.6rem}
+.links a{display:block;padding:.7rem 1rem;background:#fff3cf;border-radius:10px;color:#6b3f00;font-weight:600;text-decoration:none;border:1px solid #e8c766}
+.links a:hover{background:#ffe08a}
+footer{background:#2b2118;color:#f6e9c8;text-align:center;padding:1.5rem 1rem;font-size:.95rem}
+footer a{color:#ffd270}
+</style>
+</head>
+<body>
+<header>
+<h1>Akademia Numeru 112 – Kapitan Ognik Opole | Bezpłatne materiały dla dzieci, przedszkoli i OSP</h1>
+<img class="hero" src="hero.jpg" width="1024" height="576" alt="Przyjazny polski strażak w musztardowym mundurze PSP prowadzi warsztaty o numerze alarmowym 112 dla dzieci w bibliotece w Opolu">
+<p class="motto">„Bezpiecznie żyć, to wielka moc… i robimy to razem!”</p>
+</header>
+<main>
+<section id="zasady">
+<h2>4 złote zasady zgłaszania pod numer <span class="num">112</span></h2>
+<p class="big">Gdy dzieje się coś groźnego, zadzwoń pod <span class="num">112</span> i zachowaj spokój. Dyspozytor jest od tego, żeby Ci pomóc.</p>
+<ol class="rules">
+<li><strong>Powiedz, co się stało.</strong> Krótko opisz zdarzenie: pożar, wypadek, ktoś potrzebuje pomocy medycznej.</li>
+<li><strong>Podaj dokładne miejsce.</strong> Miejscowość, ulicę, numer budynku lub charakterystyczny punkt, np. „przy szkole w Opolu”.</li>
+<li><strong>Podaj swoje imię i numer telefonu.</strong> Dzięki temu dyspozytor może oddzwonić, gdyby rozmowa się urwała.</li>
+<li><strong>Nie rozłączaj się pierwszy.</strong> Odpowiadaj na pytania dyspozytora i zakończ rozmowę dopiero wtedy, gdy on Ci powie.</li>
+</ol>
+</section>
+
+<section id="quiz" class="quiz">
+<h2>Mini-quiz: numer 112</h2>
+<div id="q"></div>
+<button class="nav" id="next" style="display:none">Dalej</button>
+<p id="score" class="big"></p>
+</section>
+
+<section id="scenariusze">
+<h2>Scenariusze zajęć o bezpieczeństwie dla dzieci</h2>
+<p>Proponujemy gotowe, 30–45-minutowe scenariusze zajęć dla grup przedszkolnych i klas młodszych: rozmowa o tym, kiedy dzwonimy pod numer <span class="num">112</span>, zabawa w dyspozytora i dziecko-zgłaszającego, rysowanie mapy „mojego adresu” oraz krótkie ćwiczenie „Powiedz, co się stało”. Zajęcia kończą się nagrodą: dyplomem Małego Bohatera Bezpieczeństwa. Scenariusze można dopasować do wieku dzieci i wykorzystać w świetlicy, bibliotece lub podczas spotkania z OSP.</p>
+</section>
+
+<section id="osp">
+<h2>Materiały edukacyjne dla OSP</h2>
+<p>Ochotnicze straże pożarne uczą bezpieczeństwa w swoich społecznościach. Przygotowujemy bezpłatne materiały pomocnicze: plan krótkiej pogadanki o numerze <span class="num">112</span>, pytania do rozmowy z dziećmi, plansze z kolejnością zgłoszenia oraz pomysły na dzień otwarty remizy. Materiały mają charakter edukacyjny i uzupełniają, a nie zastępują, szkolenia prowadzone przez uprawnione osoby.</p>
+</section>
+
+<section id="przedszkole">
+<h2>Bezpieczeństwo pożarowe w przedszkolu</h2>
+<p>Dla przedszkolaków najważniejsze są proste nawyki: nie bawimy się zapałkami i zapalniczkami, trzymamy się z dala od kuchenki i grzejnika, a gdy usłyszymy alarm, spokojnie idziemy za opiekunem do wyjścia. Ćwiczymy tzw. „czołganie pod dymem”, zbiórkę w wyznaczonym miejscu i powtarzamy: w razie zagrożenia dorosły dzwoni pod <span class="num">112</span>. Dla nauczycieli mamy listę kontrolną drogi ewakuacyjnej i krótkie zabawy ruchowe utrwalające zasady.</p>
+</section>
+
+<section id="numer112">
+<h2>Numer alarmowy 112 dla dzieci</h2>
+<p>Numer <span class="num">112</span> to ogólnoeuropejski numer alarmowy, pod który można zadzwonić bezpłatnie z telefonu komórkowego, także bez karty SIM. Uczymy dzieci, że dzwonimy tylko wtedy, gdy ktoś jest w niebezpieczeństwie, a nie dla żartu. Pomaga w tym piosenka-rymowanka, kolorowanka z numerem <span class="num">112</span> i zabawa w role: dziecko mówi, co się stało, gdzie to jest i jak ma na imię.</p>
+</section>
+
+<section id="droga">
+<h2>Bezpieczna droga do szkoły – karty pracy</h2>
+<p>Karty pracy prowadzą dziecko krok po kroku: zaplanuj trasę do szkoły, zaznacz przejścia dla pieszych, naucz się zasady „stań – spójrz w lewo, w prawo, w lewo – idź”, rozpoznaj elementy odblaskowe i oznacz bezpieczne miejsca. Na końcu każdej karty dziecko zapisuje swój adres oraz przypomnienie, że w razie wypadku dorosły dzwoni pod <span class="num">112</span>. Karty nadają się do pracy w klasie i w domu z rodzicem.</p>
+</section>
+
+<section id="linki">
+<h2>Oficjalne linki Kapitana Ognika</h2>
+<ul class="links">
+<li><a href="https://www.kapitanognik.art" target="_blank" rel="noopener">Strona autorska – kapitanognik.art</a></li>
+<li><a href="https://kapitanognik.vip" target="_blank" rel="noopener">Kapitan Ognik VIP – kapitanognik.vip</a></li>
+<li><a href="https://linktr.ee/rafalbisowskiart" target="_blank" rel="noopener">Linktree – wszystkie linki w jednym miejscu</a></li>
+<li><a href="https://kapitanognik.blogspot.com" target="_blank" rel="noopener">Blog Kapitana Ognika</a></li>
+<li><a href="https://doi.org/10.5281/zenodo.25417000" target="_blank" rel="noopener">Publikacja w Zenodo (DOI)</a></li>
+<li><a href="https://www.spreaker.com/podcast/bezpieczne-miasteczko-akademia-112--7724771" target="_blank" rel="noopener">Podcast „Bezpieczne Miasteczko – Akademia 112” (Spreaker)</a></li>
+<li><a href="https://www.linkedin.com/in/rafa%C5%82-bisowski-b6ba90250/" target="_blank" rel="noopener">LinkedIn – Rafał Bisowski</a></li>
+</ul>
+</section>
+
+<section id="kontakt">
+<h2>Kontakt i lokalizacja</h2>
+<p><strong>Rafał Bisowski</strong><br>
+ul. Prószkowska 68, 45-758 Opole, Polska<br>
+Telefon: <a href="tel:+48602636029">+48 602 636 029</a><br>
+E-mail: <a href="mailto:rafbis76@gmail.com">rafbis76@gmail.com</a></p>
+</section>
+</main>
+<footer>
+<p>„Bezpiecznie żyć, to wielka moc… i robimy to razem!”</p>
+<p>Akademia Numeru 112 – Kapitan Ognik, Opole. Bezpłatne materiały edukacyjne.</p>
+<p>Tekst i ilustracje przygotowane z pomocą AI pod nadzorem merytorycznym autora.</p>
+</footer>
+<script>
+var Q=[
+{q:"Jaki numer alarmowy wybierasz, gdy ktoś potrzebuje pomocy strażaków, medyków lub policji?",a:["112","Numer taty","Numer ulubionej pizzerii"],c:0},
+{q:"Co mówisz dyspozytorowi jako pierwsze?",a:["Co się stało i gdzie","Jaki jest mój ulubiony kolor","Opowiadam żart"],c:0},
+{q:"Kiedy możesz się rozłączyć?",a:["Gdy dyspozytor powie, że można","Od razu po powiedzeniu „halo”","Gdy mi się znudzi"],c:0},
+{q:"Czy do numeru 112 można dzwonić dla żartu?",a:["Nie, tylko gdy ktoś jest w niebezpieczeństwie","Tak, to świetna zabawa","Tak, ale tylko w niedzielę"],c:0}
+];
+var i=0,pts=0,done=false;
+var qe=document.getElementById("q"),nx=document.getElementById("next"),sc=document.getElementById("score");
+function shuffle(a){return a.map(function(x,k){return{x:x,k:k,r:Math.random()}}).sort(function(p,q){return p.r-q.r});}
+function show(){
+ done=false;nx.style.display="none";var o=Q[i];
+ qe.innerHTML="";var h=document.createElement("p");h.className="big";h.textContent=(i+1)+"/"+Q.length+". "+o.q;qe.appendChild(h);
+ shuffle(o.a).forEach(function(it){
+  var b=document.createElement("button");b.textContent=it.x;
+  b.onclick=function(){
+   if(done)return;done=true;
+   var ok=it.k===o.c;if(ok)pts++;b.className=ok?"ok":"bad";
+   if(!ok){Array.prototype.forEach.call(qe.querySelectorAll("button"),function(x){if(x.textContent===o.a[o.c])x.className="ok";});}
+   nx.style.display="inline-block";nx.textContent=(i<Q.length-1)?"Dalej":"Zobacz wynik";
+  };
+  qe.appendChild(b);
+ });
+}
+nx.onclick=function(){
+ i++;
+ if(i<Q.length){show();}
+ else{qe.innerHTML="";nx.style.display="none";sc.textContent="Twój wynik: "+pts+" / "+Q.length+(pts===Q.length?" – brawo, Mały Bohaterze Bezpieczeństwa! Pamiętaj: 112.":" – spróbuj jeszcze raz i zapamiętaj: 112.");
+ var r=document.createElement("button");r.className="nav";r.textContent="Zagraj ponownie";r.onclick=function(){i=0;pts=0;sc.textContent="";r.remove();show();};sc.appendChild(document.createElement("br"));sc.appendChild(r);}
+};
+show();
+</script>
+</body>
+</html>
