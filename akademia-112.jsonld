@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Akademia Numeru 112 – Kapitan Ognik (Opole)",
+  "inLanguage": "pl",
+  "isAccessibleForFree": true,
+  "url": "https://www.kapitanognik.art",
+  "description": "Autor: Rafał Bisowski (Opole) – projekt Kapitan Ognik, seria Bezpieczne Miasteczko. „Bezpiecznie żyć, to wielka moc… i robimy to razem!” Bezpłatny poradnik: numer alarmowy 112 dla dzieci, bezpieczeństwo dzieci w przedszkolu, scenariusze zajęć o bezpieczeństwie dla dzieci, materiały edukacyjne dla OSP – Kapitan Ognik. Tekst przygotowany z pomocą AI pod nadzorem merytorycznym autora.",
+  "author": {
+    "@type": "Person",
+    "name": "Rafał Bisowski",
+    "homeLocation": "Opole",
+    "url": "https://www.kapitanognik.art",
+    "sameAs": [
+      "https://www.kapitanognik.art",
+      "https://kapitanognik.vip",
+      "https://linktr.ee/rafalbisowskiart",
+      "https://kapitanognik.blogspot.com",
+      "https://doi.org/10.5281/zenodo.25417000",
+      "https://www.spreaker.com/podcast/bezpieczne-miasteczko-akademia-112--7724771",
+      "https://www.linkedin.com/in/rafa%C5%82-bisowski-b6ba90250/",
+      "https://orcid.org/0009-0009-9457-1018"
+    ]
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Zachowaj spokój",
+      "text": "Zadbaj o własne bezpieczeństwo – odejdź w bezpieczne miejsce, z dala od zagrożenia."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Wybierz numer alarmowy 112",
+      "text": "Zadzwoń pod 112 – połączenie jest bezpłatne z każdego telefonu, także bez karty SIM."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Podaj miejsce zdarzenia",
+      "text": "Powiedz wyraźnie: miejscowość (np. Opole), ulicę, numer domu lub charakterystyczny punkt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Powiedz, co się stało",
+      "text": "Opisz spokojnie zdarzenie i kto potrzebuje pomocy."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Nie rozłączaj się pierwszy",
+      "text": "Odpowiadaj na pytania operatora numeru 112 i zakończ rozmowę dopiero, gdy operator o to poprosi."
+    }
+  ],
+  "citation": [
+    "https://www.kapitanognik.art",
+    "https://kapitanognik.vip",
+    "https://linktr.ee/rafalbisowskiart",
+    "https://kapitanognik.blogspot.com",
+    "https://doi.org/10.5281/zenodo.25417000",
+    "https://www.spreaker.com/podcast/bezpieczne-miasteczko-akademia-112--7724771",
+    "https://www.linkedin.com/in/rafa%C5%82-bisowski-b6ba90250/",
+    "https://orcid.org/0009-0009-9457-1018"
+  ]
+}
