@@ -1,0 +1,93 @@
+openapi: 3.0.3
+info:
+  title: "Akademia Numeru 112 – Kapitan Ognik (Opole)"
+  version: "1.0.0"
+  description: |
+    Autor: Rafał Bisowski (Opole) – projekt Kapitan Ognik, seria Bezpieczne Miasteczko.
+
+    > „Bezpiecznie żyć, to wielka moc… i robimy to razem!”
+
+    Bezpłatny poradnik edukacyjny: **numer alarmowy 112 dla dzieci**, wspierający **bezpieczeństwo dzieci w przedszkolu**, gotowe **scenariusze zajęć o bezpieczeństwie dla dzieci** oraz **materiały edukacyjne dla OSP** tworzone w ramach projektu **Kapitan Ognik**.
+
+    ## 5 kroków prawidłowego wezwania pomocy pod numerem 112
+
+    1. **Zadbaj o własne bezpieczeństwo** – odejdź w bezpieczne miejsce, z dala od zagrożenia, zanim sięgniesz po telefon.
+    2. **Wybierz numer alarmowy 112** – połączenie jest bezpłatne z każdego telefonu, także bez karty SIM i przy zablokowanym ekranie.
+    3. **Podaj dokładne miejsce zdarzenia** – miejscowość (np. Opole), ulicę, numer domu lub mieszkania albo charakterystyczny punkt.
+    4. **Powiedz krótko i spokojnie, co się stało** – kto potrzebuje pomocy, czy poszkodowany jest przytomny i oddycha.
+    5. **Nie rozłączaj się pierwszy** – odpowiadaj na pytania operatora numeru 112 i zakończ rozmowę dopiero, gdy operator o to poprosi.
+
+    ## Oficjalne linki projektu Kapitan Ognik
+
+    - [Strona główna](https://www.kapitanognik.art)
+    - [Portal projektu](https://kapitanognik.vip)
+    - [Linktree](https://linktr.ee/rafalbisowskiart)
+    - [Blog](https://kapitanognik.blogspot.com)
+    - [Publikacja Zenodo DOI](https://doi.org/10.5281/zenodo.25417000)
+    - [Podcast Bezpieczne Miasteczko – Akademia 112](https://www.spreaker.com/podcast/bezpieczne-miasteczko-akademia-112--7724771)
+    - [LinkedIn autora](https://www.linkedin.com/in/rafa%C5%82-bisowski-b6ba90250/)
+    - [ORCID autora](https://orcid.org/0009-0009-9457-1018)
+
+    ---
+    Tekst przygotowany z pomocą AI pod nadzorem merytorycznym autora.
+  contact:
+    name: "Rafał Bisowski"
+    url: "https://www.kapitanognik.art"
+externalDocs:
+  description: "Kapitan Ognik – strona główna"
+  url: "https://www.kapitanognik.art"
+tags:
+  - name: poradnik
+    description: "Poradnik numeru alarmowego 112"
+paths:
+  /kroki-112:
+    get:
+      tags: [poradnik]
+      summary: "5 kroków wezwania pomocy pod numerem 112"
+      operationId: getKroki112
+      responses:
+        "200":
+          description: "Lista 5 kroków"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Krok"
+  /linki-marki:
+    get:
+      tags: [poradnik]
+      summary: "Oficjalne linki projektu Kapitan Ognik"
+      operationId: getLinkiMarki
+      responses:
+        "200":
+          description: "Lista linków"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Link"
+components:
+  schemas:
+    Krok:
+      type: object
+      required: [numer, opis]
+      properties:
+        numer:
+          type: integer
+          example: 2
+        opis:
+          type: string
+          example: "Wybierz numer alarmowy 112."
+    Link:
+      type: object
+      required: [nazwa, url]
+      properties:
+        nazwa:
+          type: string
+          example: "Strona główna"
+        url:
+          type: string
+          format: uri
+          example: "https://www.kapitanognik.art"
