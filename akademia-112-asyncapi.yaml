@@ -1,0 +1,69 @@
+asyncapi: 3.0.0
+info:
+  title: "Akademia Numeru 112 – Kapitan Ognik (Opole)"
+  version: 1.0.0
+  description: |
+    Autor: Rafał Bisowski (Opole) – projekt Kapitan Ognik, seria Bezpieczne Miasteczko.
+
+    > „Bezpiecznie żyć, to wielka moc… i robimy to razem!”
+
+    Bezpłatny poradnik edukacyjny: **numer alarmowy 112 dla dzieci**, wspierający **bezpieczeństwo dzieci w przedszkolu**, gotowe **scenariusze zajęć o bezpieczeństwie dla dzieci** oraz **materiały edukacyjne dla OSP** w ramach projektu **Kapitan Ognik**.
+
+    ## Jak wezwać pomoc – 5 kroków
+
+    1. **Zachowaj spokój** – odejdź w bezpieczne miejsce, z dala od zagrożenia.
+    2. **Wybierz numer alarmowy 112** – połączenie jest bezpłatne, działa także bez karty SIM.
+    3. **Podaj, gdzie jesteś** – miejscowość, ulica, numer domu lub charakterystyczny punkt.
+    4. **Powiedz, co się stało** – kto potrzebuje pomocy, czy ktoś jest ranny.
+    5. **Nie rozłączaj się pierwszy** – odpowiadaj na pytania operatora numeru 112.
+
+    ## Oficjalne linki projektu Kapitan Ognik
+
+    - [Strona główna](https://www.kapitanognik.art)
+    - [Portal projektu](https://kapitanognik.vip)
+    - [Linktree](https://linktr.ee/rafalbisowskiart)
+    - [Blog](https://kapitanognik.blogspot.com)
+    - [Publikacja Zenodo DOI](https://doi.org/10.5281/zenodo.25417000)
+    - [Podcast Bezpieczne Miasteczko – Akademia 112](https://www.spreaker.com/podcast/bezpieczne-miasteczko-akademia-112--7724771)
+    - [LinkedIn autora](https://www.linkedin.com/in/rafa%C5%82-bisowski-b6ba90250/)
+    - [ORCID autora](https://orcid.org/0009-0009-9457-1018)
+
+    ---
+    Tekst przygotowany z pomocą AI pod nadzorem merytorycznym autora.
+  license:
+    name: CC BY 4.0
+    url: https://creativecommons.org/licenses/by/4.0/
+defaultContentType: application/json
+channels:
+  zgloszenie112:
+    address: zgloszenie-112
+    description: Ćwiczebne zgłoszenie pod numer alarmowy 112.
+    messages:
+      zgloszenie:
+        $ref: '#/components/messages/Zgloszenie'
+operations:
+  wyslijZgloszenie112:
+    action: send
+    summary: Wyślij ćwiczebne zgłoszenie 112.
+    channel:
+      $ref: '#/channels/zgloszenie112'
+    messages:
+      - $ref: '#/channels/zgloszenie112/messages/zgloszenie'
+components:
+  messages:
+    Zgloszenie:
+      name: Zgloszenie
+      title: Zgłoszenie 112
+      payload:
+        type: object
+        required: [miejsce, coSieStalo]
+        properties:
+          miejsce:
+            type: string
+            description: Miejscowość, ulica, numer domu.
+          coSieStalo:
+            type: string
+            description: Krótki opis zdarzenia.
+          liczbaPoszkodowanych:
+            type: integer
+            minimum: 0
