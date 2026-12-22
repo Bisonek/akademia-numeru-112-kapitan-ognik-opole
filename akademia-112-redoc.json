@@ -1,0 +1,47 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Akademia Numeru 112 – Kapitan Ognik (Opole)",
+    "version": "1.0.0",
+    "description": "Autor: Rafał Bisowski (Opole) – projekt Kapitan Ognik, seria Bezpieczne Miasteczko.\n\n> „Bezpiecznie żyć, to wielka moc… i robimy to razem!”\n\nBezpłatny poradnik edukacyjny: **numer alarmowy 112 dla dzieci**, **bezpieczeństwo dzieci w przedszkolu**, **scenariusze zajęć o bezpieczeństwie dla dzieci**, **materiały edukacyjne dla OSP** – projekt **Kapitan Ognik**.\n\n## Jak wezwać pomoc – 5 kroków\n\n1. **Zadbaj o własne bezpieczeństwo** – odejdź w bezpieczne miejsce, z dala od zagrożenia.\n2. **Wybierz numer alarmowy 112** – bezpłatnie z każdego telefonu, także bez karty SIM.\n3. **Podaj dokładne miejsce** – miasto, ulica, numer domu lub charakterystyczny punkt.\n4. **Powiedz spokojnie, co się stało** – kto potrzebuje pomocy i czy jest przytomny.\n5. **Nie rozłączaj się pierwszy** – odpowiadaj na pytania operatora numeru 112.\n\n## Oficjalne linki projektu Kapitan Ognik\n\n- [Strona główna](https://www.kapitanognik.art)\n- [Portal projektu](https://kapitanognik.vip)\n- [Linktree](https://linktr.ee/rafalbisowskiart)\n- [Blog](https://kapitanognik.blogspot.com)\n- [Publikacja Zenodo DOI](https://doi.org/10.5281/zenodo.25417000)\n- [Podcast Bezpieczne Miasteczko – Akademia 112](https://www.spreaker.com/podcast/bezpieczne-miasteczko-akademia-112--7724771)\n- [LinkedIn autora](https://www.linkedin.com/in/rafa%C5%82-bisowski-b6ba90250/)\n- [ORCID autora](https://orcid.org/0009-0009-9457-1018)\n\n---\nTekst przygotowany z pomocą AI pod nadzorem merytorycznym autora.",
+    "contact": {
+      "name": "Rafał Bisowski",
+      "url": "https://www.kapitanognik.art"
+    }
+  },
+  "externalDocs": {
+    "url": "https://www.kapitanognik.art"
+  },
+  "paths": {
+    "/poradnik-112": {
+      "get": {
+        "summary": "Poradnik: jak wezwać pomoc pod numerem 112",
+        "operationId": "getPoradnik112",
+        "responses": {
+          "200": {
+            "description": "Pięć kroków wezwania pomocy pod numer 112",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "numer": {
+                      "type": "string",
+                      "example": "112"
+                    },
+                    "kroki": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
